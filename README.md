@@ -93,7 +93,6 @@ app/build.sh 1.00
 - 应用与界面制作者：零零大人QwQ
 - 漏洞链引擎来源：[ChaYeWuu/XRING-CVE-2026-143204](https://github.com/ChaYeWuu/XRING-CVE-2026-143204)（作者 ChaYeWuu）
 - app 域 UMH 链来源：[AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)（作者 Yunnijian，GPL-2.0-only）
-- KernelSU 加载器参考：ChaYeWuu / [XRING-KSU](https://github.com/ChaYeWuu/xring-CVE-2026-99491-OS4.0)
 - KernelSU 模块来源：[tiann/KernelSU](https://github.com/tiann/KernelSU) 3.3.2 + [Ylarod/ddk](https://github.com/Ylarod/ddk)
 - 写原语参考：[xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)、[ylh440104/UAR-Android-CVE-2026-143204](https://github.com/ylh440104/UAR-Android-CVE-2026-143204)
 
