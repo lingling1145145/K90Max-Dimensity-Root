@@ -12,7 +12,8 @@
 
 ## 下载与使用
 
-- 成品在 [Releases](../../releases) 页：`K90Max天玑Root-1.00.apk`（版本 1.00 / versionCode 100）
+- 成品在 [Releases](../../releases) 页：`K90MaxRoot-1.00.apk`（版本 1.00 / versionCode 100；本机构建出的原文件名是 `K90Max天玑Root-1.00.apk`，GitHub 的 Release 资产名会过滤非 ASCII 字符，故资产名用 ASCII）
+- SHA-256：`7c8e8f80cebd84fd5ceac8683113a955222a77d49a473ece0cd9a97d6d1ce7ae`
 - 安装后打开，点「一键提权」，等日志出现「提权成功」并从状态胶囊看到结果即可。
 - 注意事项：
   - 运行期间**不要划掉后台卡片、不要清后台、不要杀进程**，否则引擎持有的 socket 被关会引起内核 oops / panic 重启。
