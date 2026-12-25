@@ -1,14 +1,15 @@
 # K90 Max 天玑 Root（CVE-2026-143204 纯 App 域提权）
 
 把 ChaYeWuu/XRING-CVE-2026-143204（玄戒 O1 / 6.18.21）的 CVE-2026-143204 利用链移植到
-**红米 K90 Max（天玑 / 联发科 D9500，内核 6.12.69-android16）** 的安卓 App。
+**红米 K90 Max（天玑 / 联发科 D9500，内核 6.12.69-android16）** 的安卓 App；
+同内核 release 的 **红米 K Pad 2** 也已实测可用。
 
 装上点「一键提权」即可：纯 App 域（uid 2000）直接跑，不需要 Shizuku、不需要 adb、
 不投递 `/data/local/tmp`；拿到 root 后自动加载 KernelSU 模块（`ksu.ko`）并把权限移交给 KSU。
 本机实测（最终版 1.00）：漏洞链到提权完成约 **1 秒以内**，随后 KernelSU 加载完成。
 
 > 仅适用于内核 release 为 `6.12.69-android16-6-g586bfab1b9c5-abogki536749445-4k` 的设备
-> （profile 里对该串做严格匹配）。其它机型 / 内核请勿使用。
+> （profile 里对该串做严格匹配）。已实测可用：红米 K90 Max、红米 K Pad 2。其它机型 / 内核请勿使用。
 
 ## 下载与使用
 
