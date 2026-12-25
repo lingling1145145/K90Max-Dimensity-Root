@@ -1,0 +1,601 @@
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== sk_buff id=1163 size=248 vlen=28
+  +0x0 next PTR 
+  +0x8 prev PTR 
+  +0x10 dev PTR 
+  +0x10 dev_scratch INT unsigned long
+  +0x0 rbnode STRUCT rb_node
+  +0x0 list STRUCT list_head
+  +0x0 ll_node STRUCT llist_node
+  +0x18 sk PTR 
+  +0x20 tstamp INT long long
+  +0x20 skb_mstamp_ns INT unsigned long long
+  +0x28 cb ARRAY 
+  +0x58 _skb_refdst INT unsigned long
+  +0x60 destructor PTR 
+  +0x58 tcp_tsorted_anchor STRUCT list_head
+  +0x58 _sk_redir INT unsigned long
+  +0x68 _nfct INT unsigned long
+  +0x70 len INT unsigned int
+  +0x74 data_len INT unsigned int
+  +0x78 mac_len INT unsigned short
+  +0x7a hdr_len INT unsigned short
+  +0x7c queue_mapping INT unsigned short
+  +0x7e __cloned_offset ARRAY 
+  +0x7e cloned INT unsigned char
+  +0x7e nohdr INT unsigned char
+  +0x7e fclone INT unsigned char
+  +0x7e peeked INT unsigned char
+  +0x7e head_frag INT unsigned char
+  +0x7e pfmemalloc INT unsigned char
+  +0x7e pp_recycle INT unsigned char
+  +0x7f active_extensions INT unsigned char
+  +0x80 __pkt_type_offset ARRAY 
+  +0x80 pkt_type INT unsigned char
+  +0x80 ignore_df INT unsigned char
+  +0x80 dst_pending_confirm INT unsigned char
+  +0x80 ip_summed INT unsigned char
+  +0x80 ooo_okay INT unsigned char
+  +0x81 __mono_tc_offset ARRAY 
+  +0x81 tstamp_type INT unsigned char
+  +0x81 tc_at_ingress INT unsigned char
+  +0x81 tc_skip_classify INT unsigned char
+  +0x81 remcsum_offload INT unsigned char
+  +0x81 csum_complete_sw INT unsigned char
+  +0x81 csum_level INT unsigned char
+  +0x82 inner_protocol_type INT unsigned char
+  +0x82 l4_hash INT unsigned char
+  +0x82 sw_hash INT unsigned char
+  +0x82 wifi_acked_valid INT unsigned char
+  +0x82 wifi_acked INT unsigned char
+  +0x82 no_fcs INT unsigned char
+  +0x82 encapsulation INT unsigned char
+  +0x82 encap_hdr_csum INT unsigned char
+  +0x83 csum_valid INT unsigned char
+  +0x83 ndisc_nodetype INT unsigned char
+  +0x83 nf_trace INT unsigned char
+  +0x83 redirected INT unsigned char
+  +0x83 from_ingress INT unsigned char
+  +0x83 nf_skip_egress INT unsigned char
+  +0x83 slow_gro INT unsigned char
+  +0x84 unreadable INT unsigned char
+  +0x86 tc_index INT unsigned short
+  +0x88 alloc_cpu INT unsigned short
+  +0x8c csum INT unsigned int
+  +0x8c csum_start INT unsigned short
+  +0x8e csum_offset INT unsigned short
+  +0x90 priority INT unsigned int
+  +0x94 skb_iif INT int
+  +0x98 hash INT unsigned int
+  +0x9c vlan_all INT unsigned int
+  +0x9c vlan_proto INT unsigned short
+  +0x9e vlan_tci INT unsigned short
+  +0xa0 napi_id INT unsigned int
+  +0xa0 sender_cpu INT unsigned int
+  +0xa4 secmark INT unsigned int
+  +0xa8 mark INT unsigned int
+  +0xa8 reserved_tailroom INT unsigned int
+  +0xac inner_protocol INT unsigned short
+  +0xac inner_ipproto INT unsigned char
+  +0xae inner_transport_header INT unsigned short
+  +0xb0 inner_network_header INT unsigned short
+  +0xb2 inner_mac_header INT unsigned short
+  +0xb4 protocol INT unsigned short
+  +0xb6 transport_header INT unsigned short
+  +0xb8 network_header INT unsigned short
+  +0xba mac_header INT unsigned short
+  +0xc0 __kabi_reserved1 INT unsigned long long
+  +0xc8 __kabi_reserved2 INT unsigned long long
+  +0x80 headers STRUCT 
+  +0xd0 tail INT unsigned int
+  +0xd4 end INT unsigned int
+  +0xd8 head PTR 
+  +0xe0 data PTR 
+  +0xe8 truesize INT unsigned int
+  +0xec users STRUCT refcount_struct
+  +0xf0 extensions PTR 
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== skb_shared_info id=16689 size=360 vlen=17
+  +0x0 flags INT unsigned char
+  +0x1 meta_len INT unsigned char
+  +0x2 nr_frags INT unsigned char
+  +0x3 tx_flags INT unsigned char
+  +0x4 gso_size INT unsigned short
+  +0x6 gso_segs INT unsigned short
+  +0x8 frag_list PTR 
+  +0x10  PTR 
+  +0x18 gso_type INT unsigned int
+  +0x1c tskey INT unsigned int
+  +0x20 dataref STRUCT 
+  +0x24 xdp_frags_size INT unsigned int
+  +0x28 destructor_arg PTR 
+  +0x30 __kabi_reserved1 INT unsigned long long
+  +0x38 __kabi_reserved2 INT unsigned long long
+  +0x40 android_oem_data1 UNION 
+  +0x58 frags VAR arena_alloc_pages._alloc_tag_cntr
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== tcp_sock id=64702 size=2432 vlen=158
+  +0x0 inet_conn PTR 
+  +0x5d0 __cacheline_group_begin__tcp_sock_read_tx ARRAY 
+  +0x5d0 max_window INT unsigned int
+  +0x5d4 rcv_ssthresh INT unsigned int
+  +0x5d8 reordering INT unsigned int
+  +0x5dc notsent_lowat INT unsigned int
+  +0x5e0 gso_segs INT unsigned short
+  +0x5e8 lost_skb_hint PTR 
+  +0x5f0 retransmit_skb_hint PTR 
+  +0x5f8 __cacheline_group_end__tcp_sock_read_tx ARRAY 
+  +0x5f8 __cacheline_group_begin__tcp_sock_read_txrx ARRAY 
+  +0x5f8 tsoffset INT unsigned int
+  +0x5fc snd_wnd INT unsigned int
+  +0x600 mss_cache INT unsigned int
+  +0x604 snd_cwnd INT unsigned int
+  +0x608 prr_out INT unsigned int
+  +0x60c lost_out INT unsigned int
+  +0x610 sacked_out INT unsigned int
+  +0x614 tcp_header_len INT unsigned short
+  +0x616 scaling_ratio INT unsigned char
+  +0x617 chrono_type INT unsigned char
+  +0x617 repair INT unsigned char
+  +0x617 tcp_usec_ts INT unsigned char
+  +0x617 is_sack_reneg INT unsigned char
+  +0x617 is_cwnd_limited INT unsigned char
+  +0x618 __cacheline_group_end__tcp_sock_read_txrx ARRAY 
+  +0x618 __cacheline_group_begin__tcp_sock_read_rx ARRAY 
+  +0x618 copied_seq INT unsigned int
+  +0x61c rcv_tstamp INT unsigned int
+  +0x620 snd_wl1 INT unsigned int
+  +0x624 tlp_high_seq INT unsigned int
+  +0x628 rttvar_us INT unsigned int
+  +0x62c retrans_out INT unsigned int
+  +0x630 advmss INT unsigned short
+  +0x632 urg_data INT unsigned short
+  +0x634 lost INT unsigned int
+  +0x638 rtt_min FUNC_PROTO 
+  +0x650 out_of_order_queue STRUCT rb_root
+  +0x658 snd_ssthresh INT unsigned int
+  +0x65c recvmsg_inq INT unsigned char
+  +0x65d __cacheline_group_end__tcp_sock_read_rx ARRAY 
+  +0x680 __cacheline_group_begin__tcp_sock_write_tx ARRAY 
+  +0x680 segs_out INT unsigned int
+  +0x684 data_segs_out INT unsigned int
+  +0x688 bytes_sent INT unsigned long long
+  +0x690 snd_sml INT unsigned int
+  +0x694 chrono_start INT unsigned int
+  +0x698 chrono_stat PTR 
+  +0x6a4 write_seq INT unsigned int
+  +0x6a8 pushed_seq INT unsigned int
+  +0x6ac lsndtime INT unsigned int
+  +0x6b0 mdev_us INT unsigned int
+  +0x6b4 rtt_seq INT unsigned int
+  +0x6b8 tcp_wstamp_ns INT unsigned long long
+  +0x6c0 tsorted_sent_queue STRUCT list_head
+  +0x6d0 highest_sack PTR 
+  +0x6d8 ecn_flags INT unsigned char
+  +0x6d9 __cacheline_group_end__tcp_sock_write_tx ARRAY 
+  +0x6d9 __cacheline_group_begin__tcp_sock_write_txrx ARRAY 
+  +0x6dc pred_flags INT unsigned int
+  +0x6e0 tcp_clock_cache INT unsigned long long
+  +0x6e8 tcp_mstamp INT unsigned long long
+  +0x6f0 rcv_nxt INT unsigned int
+  +0x6f4 snd_nxt INT unsigned int
+  +0x6f8 snd_una INT unsigned int
+  +0x6fc window_clamp INT unsigned int
+  +0x700 srtt_us INT unsigned int
+  +0x704 packets_out INT unsigned int
+  +0x708 snd_up INT unsigned int
+  +0x70c delivered INT unsigned int
+  +0x710 delivered_ce INT unsigned int
+  +0x714 app_limited INT unsigned int
+  +0x718 rcv_wnd INT unsigned int
+  +0x71c rx_opt PTR 
+  +0x734 nonagle INT unsigned char
+  +0x734 rate_app_limited INT unsigned char
+  +0x735 __cacheline_group_end__tcp_sock_write_txrx ARRAY 
+  +0x738 __cacheline_group_begin__tcp_sock_write_rx ARRAY 
+  +0x738 bytes_received INT unsigned long long
+  +0x740 segs_in INT unsigned int
+  +0x744 data_segs_in INT unsigned int
+  +0x748 rcv_wup INT unsigned int
+  +0x74c max_packets_out INT unsigned int
+  +0x750 cwnd_usage_seq INT unsigned int
+  +0x754 rate_delivered INT unsigned int
+  +0x758 rate_interval_us INT unsigned int
+  +0x75c rcv_rtt_last_tsecr INT unsigned int
+  +0x760 first_tx_mstamp INT unsigned long long
+  +0x768 delivered_mstamp INT unsigned long long
+  +0x770 bytes_acked INT unsigned long long
+  +0x778 rcv_rtt_est FUNC_PROTO 
+  +0x788 rcvq_space PTR 
+  +0x798 __cacheline_group_end__tcp_sock_write_rx ARRAY 
+  +0x798 dsack_dups INT unsigned int
+  +0x79c compressed_ack_rcv_nxt INT unsigned int
+  +0x7a0 tsq_node STRUCT list_head
+  +0x7b0 rack FUNC_PROTO 
+  +0x7c8 compressed_ack INT unsigned char
+  +0x7c9 dup_ack_counter INT unsigned char
+  +0x7c9 tlp_retrans INT unsigned char
+  +0x7c9 unused INT unsigned char
+  +0x7ca thin_lto INT unsigned char
+  +0x7ca fastopen_connect INT unsigned char
+  +0x7ca fastopen_no_cookie INT unsigned char
+  +0x7ca fastopen_client_fail INT unsigned char
+  +0x7ca frto INT unsigned char
+  +0x7cb repair_queue INT unsigned char
+  +0x7cc save_syn INT unsigned char
+  +0x7cc syn_data INT unsigned char
+  +0x7cc syn_fastopen INT unsigned char
+  +0x7cc syn_fastopen_exp INT unsigned char
+  +0x7cc syn_fastopen_ch INT unsigned char
+  +0x7cc syn_data_acked INT unsigned char
+  +0x7cd keepalive_probes INT unsigned char
+  +0x7d0 tcp_tx_delay INT unsigned int
+  +0x7d4 mdev_max_us INT unsigned int
+  +0x7d8 reord_seen INT unsigned int
+  +0x7dc snd_cwnd_cnt INT unsigned int
+  +0x7e0 snd_cwnd_clamp INT unsigned int
+  +0x7e4 snd_cwnd_used INT unsigned int
+  +0x7e8 snd_cwnd_stamp INT unsigned int
+  +0x7ec prior_cwnd INT unsigned int
+  +0x7f0 prr_delivered INT unsigned int
+  +0x7f4 last_oow_ack_time INT unsigned int
+  +0x7f8 pacing_timer STRUCT hrtimer
+  +0x838 compressed_ack_timer STRUCT hrtimer
+  +0x878 ooo_last_skb PTR 
+  +0x880 duplicate_sack PTR 
+  +0x888 selective_acks PTR 
+  +0x8a8 recv_sack_cache PTR 
+  +0x8c8 lost_cnt_hint INT int
+  +0x8cc prior_ssthresh INT unsigned int
+  +0x8d0 high_seq INT unsigned int
+  +0x8d4 retrans_stamp INT unsigned int
+  +0x8d8 undo_marker INT unsigned int
+  +0x8dc undo_retrans INT int
+  +0x8e0 bytes_retrans INT unsigned long long
+  +0x8e8 total_retrans INT unsigned int
+  +0x8ec rto_stamp INT unsigned int
+  +0x8f0 total_rto INT unsigned short
+  +0x8f2 total_rto_recoveries INT unsigned short
+  +0x8f4 total_rto_time INT unsigned int
+  +0x8f8 urg_seq INT unsigned int
+  +0x8fc keepalive_time INT unsigned int
+  +0x900 keepalive_intvl INT unsigned int
+  +0x904 linger2 INT int
+  +0x908 bpf_sock_ops_cb_flags INT unsigned char
+  +0x909 bpf_chg_cc_inprogress INT unsigned char
+  +0x90a timeout_rehash INT unsigned short
+  +0x90c rcv_ooopack INT unsigned int
+  +0x910 mtu_probe UNION 
+  +0x918 plb_rehash INT unsigned int
+  +0x91c mtu_info INT unsigned int
+  +0x920 fastopen_req FUNC_PROTO 
+  +0x928 fastopen_rsk FUNC_PROTO 
+  +0x930 saved_syn PTR 
+  +0x938 __kabi_reserved1 INT unsigned long long
+  +0x940 android_oem_data1 INT unsigned long long
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== inet_connection_sock id=64705 size=1488 vlen=33
+  +0x0 icsk_inet PTR 
+  +0x430 icsk_accept_queue PTR 
+  +0x480 icsk_bind_hash VAR sock_alloc_inode._alloc_tag_cntr
+  +0x488 icsk_bind2_hash FUNC_PROTO 
+  +0x490 icsk_timeout INT unsigned long
+  +0x498 icsk_retransmit_timer STRUCT timer_list
+  +0x4c0 icsk_delack_timer STRUCT timer_list
+  +0x4e8 icsk_rto INT unsigned int
+  +0x4ec icsk_rto_min INT unsigned int
+  +0x4f0 icsk_delack_max INT unsigned int
+  +0x4f4 icsk_pmtu_cookie INT unsigned int
+  +0x4f8 icsk_ca_ops PTR 
+  +0x500 icsk_af_ops FUNC_PROTO 
+  +0x508 icsk_ulp_ops FUNC_PROTO 
+  +0x510 icsk_ulp_data PTR 
+  +0x518 icsk_clean_acked STRUCT sk_msg
+  +0x520 icsk_sync_mss PTR 
+  +0x528 icsk_ca_state INT unsigned char
+  +0x528 icsk_ca_initialized INT unsigned char
+  +0x528 icsk_ca_setsockopt INT unsigned char
+  +0x528 icsk_ca_dst_locked INT unsigned char
+  +0x529 icsk_retransmits INT unsigned char
+  +0x52a icsk_pending INT unsigned char
+  +0x52b icsk_backoff INT unsigned char
+  +0x52c icsk_syn_retries INT unsigned char
+  +0x52d icsk_probes_out INT unsigned char
+  +0x52e icsk_ext_hdr_len INT unsigned short
+  +0x530 icsk_ack STRUCT ifreq
+  +0x548 icsk_mtup PTR 
+  +0x558 icsk_probes_tstamp INT unsigned int
+  +0x55c icsk_user_timeout INT unsigned int
+  +0x560 __kabi_reserved1 INT unsigned long long
+  +0x568 icsk_ca_priv PTR 
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== cred id=620 size=184 vlen=26
+  +0x0 usage STRUCT 
+  +0x8 uid STRUCT 
+  +0xc gid STRUCT 
+  +0x10 suid STRUCT 
+  +0x14 sgid STRUCT 
+  +0x18 euid STRUCT 
+  +0x1c egid STRUCT 
+  +0x20 fsuid STRUCT 
+  +0x24 fsgid STRUCT 
+  +0x28 securebits INT unsigned int
+  +0x30 cap_inheritable STRUCT 
+  +0x38 cap_permitted STRUCT 
+  +0x40 cap_effective STRUCT 
+  +0x48 cap_bset STRUCT 
+  +0x50 cap_ambient STRUCT 
+  +0x58 jit_keyring INT unsigned char
+  +0x60 session_keyring PTR 
+  +0x68 process_keyring PTR 
+  +0x70 thread_keyring PTR 
+  +0x78 request_key_auth PTR 
+  +0x80 security PTR 
+  +0x88 user PTR 
+  +0x90 user_ns PTR 
+  +0x98 ucounts PTR 
+  +0xa0 group_info PTR 
+  +0xa8 non_rcu INT int
+  +0xa8 rcu STRUCT callback_head
+== cred id=30607 size=184 vlen=26
+  +0x0 usage STRUCT 
+  +0x8 uid STRUCT 
+  +0xc gid STRUCT 
+  +0x10 suid STRUCT 
+  +0x14 sgid STRUCT 
+  +0x18 euid STRUCT 
+  +0x1c egid STRUCT 
+  +0x20 fsuid STRUCT 
+  +0x24 fsgid STRUCT 
+  +0x28 securebits INT unsigned int
+  +0x30 cap_inheritable STRUCT 
+  +0x38 cap_permitted STRUCT 
+  +0x40 cap_effective STRUCT 
+  +0x48 cap_bset STRUCT 
+  +0x50 cap_ambient STRUCT 
+  +0x58 jit_keyring INT unsigned char
+  +0x60 session_keyring PTR 
+  +0x68 process_keyring PTR 
+  +0x70 thread_keyring PTR 
+  +0x78 request_key_auth PTR 
+  +0x80 security PTR 
+  +0x88 user PTR 
+  +0x90 user_ns PTR 
+  +0x98 ucounts FUNC_PROTO 
+  +0xa0 group_info PTR 
+  +0xa8 non_rcu INT int
+  +0xa8 rcu STRUCT callback_head
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== selinux_state id=27719 size=128 vlen=9
+  +0x0 enforcing INT _Bool
+  +0x1 initialized INT _Bool
+  +0x2 policycap STRUCT extended_perms_data
+  +0xb android_netlink_route INT _Bool
+  +0xc android_netlink_getneigh INT _Bool
+  +0x10 status_page PTR 
+  +0x18 status_lock STRUCT mutex
+  +0x48 policy STRUCT lsm_network_audit
+  +0x50 policy_mutex STRUCT mutex
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== pipe_buffer id=8347 size=40 vlen=6
+  +0x0 page PTR 
+  +0x8 offset INT unsigned int
+  +0xc len INT unsigned int
+  +0x10 ops FUNC_PROTO 
+  +0x18 flags INT unsigned int
+  +0x20 private INT unsigned long
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== pipe_inode_info id=8345 size=184 vlen=19
+  +0x0 mutex STRUCT mutex
+  +0x30 rd_wait STRUCT wait_queue_head
+  +0x48 wr_wait STRUCT wait_queue_head
+  +0x60 head INT unsigned int
+  +0x64 tail INT unsigned int
+  +0x68 max_usage INT unsigned int
+  +0x6c ring_size INT unsigned int
+  +0x70 nr_accounted INT unsigned int
+  +0x74 readers INT unsigned int
+  +0x78 writers INT unsigned int
+  +0x7c files INT unsigned int
+  +0x80 r_counter INT unsigned int
+  +0x84 w_counter INT unsigned int
+  +0x88 poll_usage INT _Bool
+  +0x90 tmp_page PTR 
+  +0x98 fasync_readers PTR 
+  +0xa0 fasync_writers PTR 
+  +0xa8 bufs VAR cpuhp_state
+  +0xb0 user PTR 
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== sock id=2886 size=840 vlen=115
+  +0x0 __sk_common STRUCT sock_common
+  +0x88 __cacheline_group_begin__sock_write_rx ARRAY 
+  +0x88 sk_drops STRUCT 
+  +0x8c sk_peek_off INT int
+  +0x90 sk_error_queue STRUCT sk_buff_head
+  +0xa8 sk_receive_queue STRUCT sk_buff_head
+  +0xc0 sk_backlog STRUCT 
+  +0xd8 __cacheline_group_end__sock_write_rx ARRAY 
+  +0xd8 __cacheline_group_begin__sock_read_rx ARRAY 
+  +0xd8 sk_rx_dst PTR 
+  +0xe0 sk_rx_dst_ifindex INT int
+  +0xe4 sk_rx_dst_cookie INT unsigned int
+  +0xe8 sk_ll_usec INT unsigned int
+  +0xec sk_napi_id INT unsigned int
+  +0xf0 sk_busy_poll_budget INT unsigned short
+  +0xf2 sk_prefer_busy_poll INT unsigned char
+  +0xf3 sk_userlocks INT unsigned char
+  +0xf4 sk_rcvbuf INT int
+  +0xf8 sk_filter PTR 
+  +0x100 sk_wq PTR 
+  +0x100 sk_wq_raw PTR 
+  +0x108 sk_data_ready PTR 
+  +0x110 sk_rcvtimeo INT long
+  +0x118 sk_rcvlowat INT int
+  +0x11c __cacheline_group_end__sock_read_rx ARRAY 
+  +0x11c __cacheline_group_begin__sock_read_rxtx ARRAY 
+  +0x11c sk_err INT int
+  +0x120 sk_socket PTR 
+  +0x128 sk_memcg PTR 
+  +0x130 sk_policy ARRAY 
+  +0x140 __cacheline_group_end__sock_read_rxtx ARRAY 
+  +0x140 __cacheline_group_begin__sock_write_rxtx ARRAY 
+  +0x140 sk_lock STRUCT 
+  +0x160 sk_reserved_mem INT unsigned int
+  +0x164 sk_forward_alloc INT int
+  +0x168 sk_tsflags INT unsigned int
+  +0x16c __cacheline_group_end__sock_write_rxtx ARRAY 
+  +0x16c __cacheline_group_begin__sock_write_tx ARRAY 
+  +0x16c sk_write_pending INT int
+  +0x170 sk_omem_alloc STRUCT 
+  +0x174 sk_sndbuf INT int
+  +0x178 sk_wmem_queued INT int
+  +0x17c sk_wmem_alloc STRUCT refcount_struct
+  +0x180 sk_tsq_flags INT unsigned long
+  +0x188 sk_send_head PTR 
+  +0x188 tcp_rtx_queue STRUCT rb_root
+  +0x190 sk_write_queue STRUCT sk_buff_head
+  +0x1a8 sk_dst_pending_confirm INT unsigned int
+  +0x1ac sk_pacing_status INT unsigned int
+  +0x1b0 sk_frag STRUCT page_frag
+  +0x1c0 sk_timer STRUCT timer_list
+  +0x1e8 sk_pacing_rate INT unsigned long
+  +0x1f0 sk_zckey STRUCT 
+  +0x1f4 sk_tskey STRUCT 
+  +0x1f8 __cacheline_group_end__sock_write_tx ARRAY 
+  +0x1f8 __cacheline_group_begin__sock_read_tx ARRAY 
+  +0x1f8 sk_max_pacing_rate INT unsigned long
+  +0x200 sk_sndtimeo INT long
+  +0x208 sk_priority INT unsigned int
+  +0x20c sk_mark INT unsigned int
+  +0x210 sk_dst_cache PTR 
+  +0x218 sk_route_caps INT unsigned long long
+  +0x220 sk_gso_type INT unsigned short
+  +0x222 sk_gso_max_segs INT unsigned short
+  +0x224 sk_gso_max_size INT unsigned int
+  +0x228 sk_allocation INT unsigned int
+  +0x22c sk_txhash INT unsigned int
+  +0x230 sk_pacing_shift INT unsigned char
+  +0x231 sk_use_task_frag INT _Bool
+  +0x232 __cacheline_group_end__sock_read_tx ARRAY 
+  +0x232 sk_gso_disabled INT unsigned char
+  +0x232 sk_kern_sock INT unsigned char
+  +0x232 sk_no_check_tx INT unsigned char
+  +0x232 sk_no_check_rx INT unsigned char
+  +0x233 sk_shutdown INT unsigned char
+  +0x234 sk_type INT unsigned short
+  +0x236 sk_protocol INT unsigned short
+  +0x238 sk_lingertime INT unsigned long
+  +0x240 sk_prot_creator PTR 
+  +0x248 sk_callback_lock STRUCT 
+  +0x250 sk_err_soft INT int
+  +0x254 sk_ack_backlog INT unsigned int
+  +0x258 sk_max_ack_backlog INT unsigned int
+  +0x25c sk_uid STRUCT 
+  +0x260 sk_peer_lock STRUCT spinlock
+  +0x264 sk_bind_phc INT int
+  +0x268 sk_peer_pid PTR 
+  +0x270 sk_peer_cred PTR 
+  +0x278 sk_stamp INT long long
+  +0x280 sk_disconnects INT int
+  +0x284 sk_txrehash INT unsigned char
+  +0x285 sk_clockid INT unsigned char
+  +0x286 sk_txtime_deadline_mode INT unsigned char
+  +0x286 sk_txtime_report_errors INT unsigned char
+  +0x286 sk_txtime_unused INT unsigned char
+  +0x288 sk_user_data PTR 
+  +0x290 sk_security PTR 
+  +0x298 sk_cgrp_data STRUCT sock_cgroup_data
+  +0x2a8 sk_state_change PTR 
+  +0x2b0 sk_write_space PTR 
+  +0x2b8 sk_error_report PTR 
+  +0x2c0 sk_backlog_rcv PTR 
+  +0x2c8 sk_destruct PTR 
+  +0x2d0 sk_reuseport_cb PTR 
+  +0x2d8 sk_bpf_storage PTR 
+  +0x2e0 sk_rcu STRUCT callback_head
+  +0x2f0 ns_tracker STRUCT 
+  +0x2f0 sk_user_frags STRUCT xarray
+  +0x300 __kabi_reserved1 INT unsigned long long
+  +0x308 __kabi_reserved2 INT unsigned long long
+  +0x310 __kabi_reserved3 INT unsigned long long
+  +0x318 __kabi_reserved4 INT unsigned long long
+  +0x320 __kabi_reserved5 INT unsigned long long
+  +0x328 __kabi_reserved6 INT unsigned long long
+  +0x330 __kabi_reserved7 INT unsigned long long
+  +0x338 __kabi_reserved8 INT unsigned long long
+  +0x340 android_oem_data1 INT unsigned long long
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== proto id=2904 size=456 vlen=57
+  +0x0 close PTR 
+  +0x8 pre_connect PTR 
+  +0x10 connect PTR 
+  +0x18 disconnect PTR 
+  +0x20 accept PTR 
+  +0x28 ioctl PTR 
+  +0x30 init PTR 
+  +0x38 destroy PTR 
+  +0x40 shutdown PTR 
+  +0x48 setsockopt PTR 
+  +0x50 getsockopt PTR 
+  +0x58 keepalive PTR 
+  +0x60 compat_ioctl PTR 
+  +0x68 sendmsg PTR 
+  +0x70 recvmsg PTR 
+  +0x78 splice_eof PTR 
+  +0x80 bind PTR 
+  +0x88 bind_add PTR 
+  +0x90 backlog_rcv PTR 
+  +0x98 bpf_bypass_getsockopt PTR 
+  +0xa0 release_cb PTR 
+  +0xa8 hash PTR 
+  +0xb0 unhash PTR 
+  +0xb8 rehash PTR 
+  +0xc0 get_port PTR 
+  +0xc8 put_port PTR 
+  +0xd0 psock_update_sk_prot PTR 
+  +0xd8 inuse_idx INT unsigned int
+  +0xe0 stream_memory_free PTR 
+  +0xe8 sock_is_readable PTR 
+  +0xf0 enter_memory_pressure PTR 
+  +0xf8 leave_memory_pressure PTR 
+  +0x100 memory_allocated PTR 
+  +0x108 per_cpu_fw_alloc PTR 
+  +0x110 sockets_allocated PTR 
+  +0x118 memory_pressure PTR 
+  +0x120 sysctl_mem PTR 
+  +0x128 sysctl_wmem PTR 
+  +0x130 sysctl_rmem PTR 
+  +0x138 sysctl_wmem_offset INT unsigned int
+  +0x13c sysctl_rmem_offset INT unsigned int
+  +0x140 max_header INT int
+  +0x144 no_autobind INT _Bool
+  +0x148 slab PTR 
+  +0x150 obj_size INT unsigned int
+  +0x154 ipv6_pinfo_offset INT unsigned int
+  +0x158 slab_flags INT unsigned int
+  +0x15c useroffset INT unsigned int
+  +0x160 usersize INT unsigned int
+  +0x168 orphan_count PTR 
+  +0x170 rsk_prot PTR 
+  +0x178 twsk_prot PTR 
+  +0x180 h UNION 
+  +0x188 owner PTR 
+  +0x190 name ARRAY 
+  +0x1b0 node STRUCT list_head
+  +0x1c0 diag_destroy PTR 
+btf at 27165412 ver 1 hdr 24 type_len 4284236 str_len 2793481
+types 168575
+== sk_buff_fclones id=65021 size=504 vlen=3
+  +0x0 skb1 STRUCT sk_buff
+  +0xf8 skb2 STRUCT sk_buff
+  +0x1f0 fclone_ref STRUCT refcount_struct

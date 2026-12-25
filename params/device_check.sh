@@ -1,0 +1,16 @@
+#!/system/bin/sh
+# K90 Max (天玑) CVE-2026-143204 环境自检
+echo "uid=$(id -u) euid=$(id -u)"
+echo "kernel: $(uname -r)"
+echo "cpu_nr: $(nproc 2>/dev/null || grep -c ^processor /proc/cpuinfo)"
+echo "optmem_max: $(cat /proc/sys/net/core/optmem_max 2>/dev/null)"
+echo "kptr_restrict: $(cat /proc/sys/kernel/kptr_restrict 2>/dev/null)"
+echo "selinux_enforce: $(cat /sys/fs/selinux/enforce 2>/dev/null)"
+echo "uhid: $(ls -l /dev/uhid 2>&1)"
+echo "tracefs: $(ls -ld /sys/kernel/tracing 2>&1)"
+echo "kprobe_events: $(ls -l /sys/kernel/tracing/kprobe_events 2>&1)"
+echo "trace: $(ls -l /sys/kernel/tracing/trace 2>&1)"
+echo "tracefs_write_test: $( (echo 0 > /sys/kernel/tracing/tracing_on) 2>&1; echo rc=$? )"
+echo "kprobe_list: $(head -3 /sys/kernel/tracing/kprobe_events 2>&1)"
+echo "slab.kmalloc512/uhid: $(grep -E '^(kmalloc-512|skbuff_fclone_cache)' /proc/slabinfo 2>/dev/null)"
+echo "module_vermagic: $(uname -r)"

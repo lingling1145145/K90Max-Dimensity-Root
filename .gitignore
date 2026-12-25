@@ -1,0 +1,9 @@
+dist/
+*.apk
+build/
+*.tmp
+*.log
+.idea/
+__pycache__/
+*.class
+keystore.properties

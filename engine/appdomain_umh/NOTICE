@@ -1,0 +1,53 @@
+appdomain_umh — CVE-2026-143204 app-domain UMH chain (violin / XRING O1 port)
+=============================================================================
+
+Upstream project:
+  AwesomeHyper / CVE-2026-143204
+  https://github.com/AwesomeHyper/CVE-2026-143204
+  Commit: 6eb80ccbfa673da862d699b8d50c115e066a6784
+  Copyright (C) 2026 Yunnijian
+  License: GPL-2.0-only (see LICENSE in this directory)
+
+Files derived from upstream (GPL-2.0-only), built into libexploit_umh.so and
+libviolinhelper.so:
+  profile.h, profile.c      upstream src/profile.h, src/profile.c
+  uar_61821.c               upstream src/uar_61821.c (with profile support)
+  race_61821.inc            upstream src/race_61821.inc (included by uar_61821.c)
+  violin_ksu_helper.c       derived from upstream src/umh_ksu_helper.c
+                            (root keeper and mmap marker logic)
+
+Profiles:
+  profiles/violin-g284297031c53-cve143204-profile.json — violin kernel profile
+  (offsets from BTF on target Image; direct-map/vmemmap constants verified
+  against target Image disassembly; link-time symbol addresses for g284297031c53).
+
+Modifications for XRING O1 (Xiaomi Pad 7S Pro / violin, kernel
+6.18.21-android17-5-g284297031c53-abogki553682993-4k), 2026-12-24, ChaYeWuu:
+  - Added the violin kernel profile (BTF offsets, symbol addresses, 39-bit VA
+    KASLR slide window).
+  - uar_61821.c: writes KASLR slide to <marker>.slide after Stage A success so
+    the helper receives it without kallsyms/tracefs; ignores SIGPIPE so log
+    reader closure cannot kill a hazardous process; selftest slide sample made
+    profile-relative and selftest CPU list taken from sched_getaffinity.
+  - violin_ksu_helper.c: runs KSU via a separate external process (fork + execv)
+    of our own shadow-syscall-table loader with <slide> <ksu.ko> <ksufd.ko>,
+    never linked into this helper; forks root keeper (hb-root-hold) before any
+    module load; captures loader output through memfd into the mmap'd marker;
+    optional <marker>.paths (3 lines: loader, ksu.ko, ksufd.ko) so all KsuVariant
+    module pairs can be selected; clears module_blacklist sysfs string and
+    restores SELinux Enforcing when KSU is live; no OnePlus guard module logic.
+
+Research reference (no code copied from it; that repository has no license file):
+  Use-After-Rebirth (CVE-2026-143204 / CVE-2026-143466) by Hyunwoo Kim (@v4bel),
+  https://github.com/V4bel/UAR — vulnerability mechanics follow the public report;
+  AwesomeHyper's NOTICE states its files are its own implementation.
+
+Licensing boundary:
+  This directory and libexploit_umh.so / libviolinhelper.so are GPL-2.0-only.
+  Other parts of this repository remain Apache-2.0 (root LICENSE), including
+  native/p3_ksu_loader.c (built as the standalone libksuloader.so executable).
+  The Kotlin app launches the
+  chain binary via ProcessBuilder (separate OS process), and the UMH helper
+  invokes libksuloader.so via fork/execv with command-line arguments only (no
+  static linking). Distribution together in an APK or repository is aggregation
+  of independent programs under GPLv2 section 2.
