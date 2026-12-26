@@ -27,7 +27,7 @@
 
 ```
 README.md
-LICENSE                      GPL-2.0-only
+LICENSE                      GPL-3.0
 app/                         安卓 App 源码（Java，无 Gradle）
   AndroidManifest.xml
   res/  src/                 界面与流程
@@ -99,7 +99,7 @@ app/build.sh 1.00
 
 ## 许可
 
-- 仓库整体按 **GPL-2.0-only** 发布（见 `LICENSE`）。
+- 仓库整体按 **GPL-3.0** 发布（见 `LICENSE`），任何人拿到本仓库都可以直接按 GPL-3.0 的条款使用、修改与再分发。
 - `engine/appdomain_umh/` 目录及其编出的二进制为 GPL-2.0-only，上游版权、版本与修改说明见该目录的 `LICENSE` 与 `NOTICE`。
 - 遵守开源精神：修改或分发请保持开源，并保留上述致谢。
 
@@ -110,5 +110,5 @@ app/build.sh 1.00
 
 ## 许可协议
 
-- 本仓库以 **GPL-2.0-only** 开源，完整条款见 [LICENSE](LICENSE)。
+- 本仓库以 **GPL-3.0** 开源，完整条款见 [LICENSE](LICENSE)，拿到仓库即可直接使用。
 - 除上述协议授予的权利外，作者明确允许**上游与下游项目**（包括本仓库所参考、移植或衍生的原始项目，以及基于本仓库代码继续开发、修改、再分发的项目）无条件采用、合并、再分发本仓库的代码与文档，无需另行取得作者同意。
